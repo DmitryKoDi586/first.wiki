@@ -41,5 +41,24 @@
   Использовать блок try-catch или try-with-resources, использовать 
 ключевое слово throws.
 
+---
 
+Класс Exception(который является подклассом класса Throwable) делится на два 
+типа исключений - RuntimeException(который является непроверенными исключениями
+(checked) и проверенные исключения(unchecked).
+
+---
+
+Наследники RuntimeException не нуждаются в объявлении в сигнатуре метода, 
+если они могут быть созданы в данном методе. Их можно отлавливать с помощью блока try-catch
+
+Наследники Runtime - IllegalArgumentException, NullPointerException, 
+IndexOutOfBoundsException...
+
+---
+
+Проверенные исключения нуждаются в объявлении с помощью ключевого слова throws 
+в сигнатуре метода и они также могут быть пойманы.
+
+Примеры проверяемых исключений:  FileNotFoundException, TimeoutException и SQLException...
 
