@@ -124,3 +124,31 @@ all
 если не network то console
 
 В network мы можем найти несколько запросов которые делает фронт на сервер.
+
+---
+
+Использования @RequestPart для того чтобы в одном методе
+делалось два запроса и можно было несколько файлов передавать
+Например если передается и json и multypartFile то это уже
+перегрузка запроса, и он такое не может поддерживать. Ладно если
+file + string такое еще нормально
+
+Для связи полей объектов модели с элементами HTML-форм можно использовать
+аннотацию @ModelAttribute, например:
+
+```java
+@PostMapping("/register")
+public String submitForm(@ModelAttribute("user") User user) {
+  // код обработки регистрации нового пользователя
+}
+```
+
+при html-форме:
+```html
+<form>
+  <input type="text" name="name" />
+  <input type="text" name="surname" />
+  <input type="text" name="address" />
+  <input type="submit" value="Submit" />
+</form>
+```
